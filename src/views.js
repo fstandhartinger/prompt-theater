@@ -47,11 +47,12 @@ button[type=submit]:disabled{opacity:.6;cursor:wait}
 .steps li::before{content:counter(step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:#1a202b;border:1px solid var(--line);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center}
 .steps li strong{display:block}
 .steps li p{margin:2px 0 0;color:var(--muted);font-size:15px}
-.timeline{display:flex;gap:0;margin:18px 0;flex-wrap:wrap}
+.timeline{display:flex;gap:0;margin:18px 0;flex-wrap:wrap;overflow:hidden}
 .timeline div{flex:1 1 90px;min-width:86px;position:relative;padding:14px 8px 0;text-align:center;font-size:12.5px;color:var(--muted)}
 .timeline div::before{content:'';position:absolute;top:4px;left:50%;transform:translateX(-50%);width:11px;height:11px;border-radius:50%;background:var(--red)}
 .timeline div::after{content:'';position:absolute;top:9px;left:calc(50% + 8px);right:calc(-50% + 8px);height:2px;background:var(--line)}
 .timeline div:last-child::after{display:none}
+@media (max-width:560px){.timeline div::after{display:none}}
 .timeline div strong{display:block;color:var(--ink);font-size:13px}
 .scene{border-top:1px solid var(--line);padding:12px 0}
 .scene:first-of-type{border-top:0}
